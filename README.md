@@ -66,10 +66,6 @@ dotnet run
 
 6. Open the URL displayed in the terminal after the application starts.
 
-## Project Structure
-
-`Client/Pages/Index.razor` - Main sample page that demonstrates globalization and localization behavior using a Syncfusion Blazor DataGrid with paging, menu filtering, localized date formatting (`Format="d"`), and localized currency formatting (`Format="C2"`). The page generates sample `Order` data in the `OnInitialized()` method and binds it to the grid through the `DataSource` property.
-
 ## Support and Feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
